@@ -1,0 +1,17 @@
+{
+ "name": "semib_dacs",
+ "group": "SEMISL_B",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above the supervised-only reference",
+ "metric": "val mIoU (19 classes)",
+ "value": 0.3123,
+ "chance": 0.3021,
+ "first10_loss": 1.48271,
+ "last10_loss": 0.47529,
+ "gpu_h": 0.028,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-28 07:33",
+ "notes": "DACS (Tranheden et al. 2021) as semi-supervised segmentation: half of the ground-truth classes of a labelled frame pasted onto an unlabelled frame; target = ground truth on the pasted pixels and mean-teacher (0.99) pseudo-labels elsewhere, weighted by the confident fraction (p > 0.968); 502 labelled / 4525 unlabelled frames; 4000 steps; seed 777"
+}
